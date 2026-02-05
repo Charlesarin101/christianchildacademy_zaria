@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Christian Child Academy | Zaria, Kaduna State</title>
+  <meta name="description" content="Christian Child Academy is a Christ-centered Nursery & Primary School in New Extension, Samaru, Zaria, Kaduna State. Admissions open. Resumption: Monday, 20 April 2026. Partner or book a visit." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Christian Child Academy | Zaria, Kaduna State" />
+  <meta property="og:description" content="A Christ-centered Nursery & Primary School in Zaria. Admissions open. Partner or book a visit." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/logo.png" />
+
+  <!-- Brand Colors -->
+  <meta name="theme-color" content="#0B3D2E" />
+
+  <!-- Fonts (safe, fast) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --green:#0B3D2E;
+      --gold:#C9A227;
+      --white:#FFFFFF;
+      --cream:#F5F3EE;
+      --char:#333333;
+      --muted: rgba(51,51,51,.75);
+      --radius: 20px;
+      --shadow: 0 14px 40px rgba(0,0,0,.10);
+      --shadow2: 0 10px 28px rgba(0,0,0,.08);
+      --max: 1120px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: Montserrat, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--char);
+      background:var(--white);
+      line-height:1.6;
+    }
+    a{color:var(--green); text-decoration:none}
+    a:hover{text-decoration:underline}
+    img{max-width:100%; display:block}
+
+    .container{width:min(var(--max), 92vw); margin:0 auto}
+    .serif{font-family:"Libre Baskerville", Georgia, "Times New Roman", serif}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      background:rgba(255,255,255,.92);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid rgba(0,0,0,.06);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; padding:12px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 240px;
+    }
+    .brand img{
+      width:48px; height:48px; object-fit:contain;
+      filter: drop-shadow(0 6px 14px rgba(0,0,0,.10));
+    }
+    .brand-title{font-weight:800; color:var(--green); letter-spacing:.2px}
+    .brand-sub{font-size:12.5px; color:rgba(51,51,51,.70)}
+    nav.links{
+      display:flex; align-items:center; gap:18px;
+    }
+    nav.links a{
+      font-weight:700; font-size:13px;
+      color:rgba(51,51,51,.86);
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:12px 16px;
+      border-radius:999px;
+      border:1px solid var(--green);
+      background:var(--green);
+      color:var(--white)!important;
+      font-weight:800;
+      box-shadow: var(--shadow2);
+      transition: transform .08s ease, filter .12s ease;
+      white-space:nowrap;
+    }
+    .btn:hover{filter:brightness(.98); text-decoration:none}
+    .btn:active{transform: translateY(1px)}
+    .btn.outline{
+      background:transparent;
+      color:var(--green)!important;
+      box-shadow:none;
+    }
+    .btn.small{padding:10px 14px; font-size:13px}
+
+    /* Mobile nav */
+    .hamburger{
+      display:none;
+      border:1px solid rgba(0,0,0,.12);
+      background:var(--white);
+      border-radius:12px;
+      padding:10px 12px;
+      font-weight:800;
+      color:var(--green);
+    }
+    .drawer{
+      display:none;
+      padding:12px 0 18px;
+      border-top:1px solid rgba(0,0,0,.06);
+    }
+    .drawer a{
+      display:block;
+      padding:10px 6px;
+      font-weight:800;
+      color:rgba(51,51,51,.86);
+    }
+
+    /* Hero */
+    .hero{
+      background:
+        radial-gradient(900px 300px at 20% 10%, rgba(201,162,39,.18), transparent 60%),
+        radial-gradient(900px 320px at 85% 0%, rgba(11,61,46,.14), transparent 58%),
+        linear-gradient(180deg, var(--white), #fff 60%, var(--cream));
+      padding:46px 0 40px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.25fr .95fr;
+      gap:22px;
+      align-items:start;
+    }
+    .kicker{
+      display:inline-flex; gap:10px; align-items:center;
+      background: rgba(11,61,46,.08);
+      color: var(--green);
+      border:1px solid rgba(11,61,46,.12);
+      padding:9px 12px;
+      border-radius:999px;
+      font-weight:900;
+      font-size:12.5px;
+      margin:0 0 12px;
+    }
+    h1{
+      margin:0 0 12px;
+      color: var(--green);
+      line-height:1.15;
+      font-size: clamp(30px, 4vw, 48px);
+      letter-spacing:-.2px;
+    }
+    .accent{color:var(--gold)}
+    .lead{
+      margin:0 0 14px;
+      color: rgba(51,51,51,.83);
+      font-size: 15.5px;
+      max-width: 660px;
+    }
+    .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin:16px 0 10px}
+    .facts{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
+    .pill{
+      background: rgba(255,255,255,.75);
+      border:1px solid rgba(0,0,0,.08);
+      border-radius:999px;
+      padding:8px 10px;
+      font-weight:800;
+      font-size:12px;
+      color: rgba(51,51,51,.78);
+    }
+
+    .card{
+      background: var(--white);
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:18px;
+    }
+    .card h3{
+      margin:0 0 10px;
+      color:var(--green);
+      font-size:16px;
+      letter-spacing:-.2px;
+    }
+    .check{
+      margin:0; padding-left:18px;
+    }
+    .check li{margin:9px 0; font-weight:600; color:rgba(51,51,51,.82)}
+    .muted{color:var(--muted)}
+    .divider{height:1px; background:rgba(0,0,0,.08); margin:14px 0}
+
+    /* Sections */
+    section{padding:56px 0}
+    .alt{background: var(--cream)}
+    .head{max-width:860px; margin-bottom:18px}
+    .head h2{
+      margin:0 0 10px;
+      color:var(--green);
+      font-size: clamp(22px, 3vw, 34px);
+      letter-spacing:-.2px;
+    }
+    .head p{margin:0; color: rgba(51,51,51,.82)}
+
+    .grid2{display:grid; grid-template-columns: 1fr 1fr; gap:16px}
+    .grid3{display:grid; grid-template-columns: repeat(3, 1fr); gap:16px}
+
+    .mini-title{
+      margin:0 0 6px;
+      font-weight:900;
+      letter-spacing:.2px;
+      color: rgba(51,51,51,.86);
+      font-size:12.5px;
+      text-transform: uppercase;
+    }
+
+    /* Values */
+    .values{display:grid; grid-template-columns: repeat(3, 1fr); gap:14px}
+    .value{
+      display:flex; gap:12px;
+      background:var(--white);
+      border:1px solid rgba(0,0,0,.08);
+      border-radius:var(--radius);
+      padding:14px;
+      box-shadow: var(--shadow2);
+    }
+    .badge{
+      width:38px; height:38px;
+      display:grid; place-items:center;
+      border-radius:14px;
+      background: rgba(201,162,39,.18);
+      border: 1px solid rgba(201,162,39,.42);
+      font-weight:1000;
+      color:var(--green);
+      flex: 0 0 auto;
+    }
+    .value h4{margin:0 0 4px; color:var(--green); font-size:14px}
+    .value p{margin:0; color:rgba(51,51,51,.78); font-size:13.5px}
+
+    /* Highlight */
+    .highlight{
+      border-left: 6px solid var(--gold);
+    }
+
+    /* Gallery */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    figure.shot{
+      margin:0;
+      overflow:hidden;
+      border-radius: var(--radius);
+      border:1px solid rgba(0,0,0,.08);
+      background:var(--white);
+      box-shadow: var(--shadow2);
+    }
+    figure.shot img{
+      width:100%;
+      height:240px;
+      object-fit:cover;
+      background: #ddd;
+    }
+    figure.shot figcaption{
+      padding:12px 14px;
+      font-weight:900;
+      color: rgba(51,51,51,.84);
+      border-top:1px solid rgba(0,0,0,.06);
+    }
+
+    /* Contact */
+    .contact-cards .card p{margin: 10px 0}
+    .form label{
+      display:block;
+      font-weight:900;
+      font-size:12.5px;
+      color: rgba(51,51,51,.82);
+      margin: 10px 0 6px;
+    }
+    .form input, .form textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:14px;
+      border:1px solid rgba(0,0,0,.15);
+      font: inherit;
+      background: var(--white);
+    }
+    .form input:focus, .form textarea:focus{
+      outline: 2px solid rgba(201,162,39,.35);
+      border-color: rgba(201,162,39,.70);
+    }
+    .small{font-size:12px}
+
+    /* Footer */
+    footer{
+      background: var(--green);
+      color: rgba(255,255,255,.92);
+      padding:22px 0;
+    }
+    .footer-row{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+    footer a{color:var(--white); font-weight:900}
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns:1fr}
+      nav.links{display:none}
+      .hamburger{display:inline-flex}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      .values{grid-template-columns:1fr}
+      .gallery{grid-template-columns:1fr}
+      figure.shot img{height:260px}
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Home">
+        <img src="assets/logo.png" alt="Christian Child Academy logo" />
+        <div>
+          <div class="brand-title">Christian Child Academy</div>
+          <div class="brand-sub">New Extension, Samaru • Zaria, Kaduna State</div>
+        </div>
+      </a>
+
+      <nav class="links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#values">Values</a>
+        <a href="#programs">Programs</a>
+        <a href="#invest">Partner</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#admissions">Admissions</a>
+        <a class="btn small" href="#contact">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="navBtn" type="button" aria-expanded="false" aria-controls="drawer">Menu</button>
+    </div>
+
+    <div class="container drawer" id="drawer" role="navigation" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#values">Values</a>
+      <a href="#programs">Programs</a>
+      <a href="#invest">Partner</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">Christ-centered Nursery & Primary School • Zaria</p>
+          <h1 class="serif">Educating the Mind, <span class="accent">Grounding the Soul</span></h1>
+          <p class="lead">
+            We are building a calm, disciplined, and safe learning environment where children grow in
+            knowledge, character, and Christian values—without noise, without compromise.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn" href="https://wa.me/2348136805462">Book a Visit (WhatsApp)</a>
+            <a class="btn outline" href="#invest">Partner / Invest</a>
+          </div>
+
+          <div class="facts">
+            <div class="pill">📅 Resumption: Mon, 20 April 2026</div>
+            <div class="pill">✅ Admissions Open (Controlled Intake)</div>
+            <div class="pill">📍 New Extension, Samaru, Zaria</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Quick Snapshot</h3>
+          <ul class="check">
+            <li>Nursery (1–3) & Primary (1–5)</li>
+            <li>Small class sizes & personal attention</li>
+            <li>Disciplined culture & child safety</li>
+            <li>Christian values & moral formation</li>
+          </ul>
+          <div class="divider"></div>
+          <p class="muted small">
+            Open Day: <strong>To be announced</strong> through official and community announcements.<br>
+            Visits are available <strong>by appointment</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">About the Academy</h2>
+          <p>
+            Christian Child Academy exists to serve families in Zaria who desire a school that combines
+            <strong>academic excellence</strong> with <strong>Christian character formation</strong>.
+            We focus on holistic child development—spiritual, intellectual, emotional, and physical—
+            within a structured environment that builds confidence, discipline, and lifelong learning habits.
+          </p>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <p class="mini-title">Vision</p>
+            <h3 class="serif">Raising Godly Minds</h3>
+            <p class="muted">
+              To raise godly, disciplined, and academically sound children who will positively impact society.
+            </p>
+          </div>
+          <div class="card">
+            <p class="mini-title">Mission</p>
+            <h3 class="serif">Faith + Excellence</h3>
+            <p class="muted">
+              To provide quality education grounded in Christian values, strong academics, character formation, and child safety.
+            </p>
+          </div>
+          <div class="card">
+            <p class="mini-title">Promise</p>
+            <h3 class="serif">Stewardship & Care</h3>
+            <p class="muted">
+              Every child entrusted to us will be taught with care, discipline, faith, and excellence.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section id="values" class="alt">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">Core Values (FECCID)</h2>
+          <p>These values shape our culture, teaching standards, and student development.</p>
+        </div>
+
+        <div class="values">
+          <div class="value"><div class="badge">F</div><div><h4>Faith</h4><p>Spiritual foundation and godly living.</p></div></div>
+          <div class="value"><div class="badge">E</div><div><h4>Excellence</h4><p>High standards in teaching and learning.</p></div></div>
+          <div class="value"><div class="badge">C</div><div><h4>Character</h4><p>Discipline, responsibility, respect.</p></div></div>
+          <div class="value"><div class="badge">C</div><div><h4>Compassion</h4><p>Kindness, empathy, service.</p></div></div>
+          <div class="value"><div class="badge">I</div><div><h4>Integrity</h4><p>Truthfulness, accountability, trust.</p></div></div>
+          <div class="value"><div class="badge">D</div><div><h4>Discipline</h4><p>Order, consistency, growth.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="programs">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">Academic Programs</h2>
+          <p>
+            Our curriculum aligns with Nigerian educational standards and is enriched with Christian moral instruction and character formation.
+          </p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <p class="mini-title">Nursery</p>
+            <h3 class="serif">Nursery 1–3</h3>
+            <p class="muted">
+              Foundational learning, language development, numbers, creativity, and structured play in a safe, nurturing environment.
+            </p>
+            <ul class="check">
+              <li>Early literacy & numeracy</li>
+              <li>Routine and behavior formation</li>
+              <li>Child-centered care</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <p class="mini-title">Primary</p>
+            <h3 class="serif">Primary 1–5</h3>
+            <p class="muted">
+              Strong foundations in core subjects, discipline, confidence, and leadership habits.
+            </p>
+            <ul class="check">
+              <li>English, Maths, Basic Science, Social Studies</li>
+              <li>Christian Religious Studies & moral instruction</li>
+              <li>Creative Arts & Physical/Health Education</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card highlight" style="margin-top:16px">
+          <h3 class="serif">What Makes Us Different</h3>
+          <div class="grid3">
+            <div>
+              <p class="mini-title">Safety & Care</p>
+              <p class="muted">Child-first environment with clear supervision and orderly routines.</p>
+            </div>
+            <div>
+              <p class="mini-title">Disciplined Culture</p>
+              <p class="muted">Firm standards, respectful conduct, consistent systems.</p>
+            </div>
+            <div>
+              <p class="mini-title">Qualified Teaching</p>
+              <p class="muted">Caring teachers committed to excellence and values.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVEST -->
+    <section id="invest" class="alt">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">Partnership & Investment</h2>
+          <p>
+            We welcome partners who believe in quality education, Christian values, and long-term community impact.
+            Our approach is controlled growth: start well, build trust, then expand responsibly.
+          </p>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <p class="mini-title">Use of Funds</p>
+            <h3 class="serif">Stewardship-Focused Deployment</h3>
+            <ul class="check">
+              <li>Classroom setup & furniture</li>
+              <li>Teaching & learning materials</li>
+              <li>Staff recruitment & training</li>
+              <li>Child safety & learning environment</li>
+              <li>School identity & educational resources</li>
+            </ul>
+            <div class="divider"></div>
+            <p class="muted small">
+              We prioritize sustainability and measurable standards, not rushed expansion.
+            </p>
+          </div>
+
+          <div class="card">
+            <p class="mini-title">Ways to Partner</p>
+            <h3 class="serif">Phased Support Options</h3>
+            <ul class="check">
+              <li>Financial support (phased)</li>
+              <li>In-kind support (furniture, books, materials)</li>
+              <li>Facility support (temporary venue / daycare launch)</li>
+              <li>Training & mentorship support</li>
+            </ul>
+
+            <div class="cta-row">
+              <a class="btn outline" href="mailto:christianchildacademy.zaria@gmail.com?subject=Partnership%20Inquiry%20-%20Christian%20Child%20Academy">Email Partnership</a>
+              <a class="btn" href="https://wa.me/2348136805462">WhatsApp Partnership</a>
+            </div>
+
+            <p class="muted small">
+              You can request the full Investor Pitch and Financial Snapshot directly via WhatsApp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">Gallery</h2>
+          <p>
+            Official identity and uniform concepts. Campus/classroom photos will be added as facilities are prepared.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot">
+            <img src="assets/uniform.png" alt="Official school uniform concept" />
+            <figcaption>Official School Uniform</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <img src="assets/sportswear.png" alt="Sports and activity wear concept" />
+            <figcaption>Sports & Activity Wear</figcaption>
+          </figure>
+
+          <figure class="shot">
+            <img src="assets/logo.png" alt="Christian Child Academy shield logo" />
+            <figcaption>School Identity (Shield Mark)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADMISSIONS -->
+    <section id="admissions" class="alt">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">Admissions</h2>
+          <p>
+            Admissions are now open for Nursery and Primary classes.
+            <strong>School resumption is Monday, 20 April 2026.</strong>
+            Open Day details will be announced through official and community announcements.
+            Visits are available <strong>by appointment</strong>.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="grid3">
+            <div>
+              <p class="mini-title">Location</p>
+              <p class="muted">New Extension, Samaru, Zaria, Kaduna State</p>
+            </div>
+            <div>
+              <p class="mini-title">Session Start</p>
+              <p class="muted">Mon, 20 April 2026</p>
+            </div>
+            <div>
+              <p class="mini-title">Enrollment Policy</p>
+              <p class="muted">Controlled intake (quality-first)</p>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <p class="muted small">
+            To enquire about admissions or to book a visit, contact us via WhatsApp or email below.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="https://wa.me/2348136805462">Contact Admissions (WhatsApp)</a>
+            <a class="btn outline" href="#contact">Contact Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="head">
+          <h2 class="serif">Contact</h2>
+          <p>For admissions, visits, partnerships, and support—reach us directly.</p>
+        </div>
+
+        <div class="grid2 contact-cards">
+          <div class="card">
+            <h3 class="serif">Contact Details</h3>
+            <p><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/2348136805462">+234 813 680 5462</a></p>
+            <p><strong>Email:</strong> <a href="mailto:christianchildacademy.zaria@gmail.com">christianchildacademy.zaria@gmail.com</a></p>
+            <p><strong>Address:</strong> New Extension, Samaru, Zaria, Kaduna State, Nigeria</p>
+
+            <div class="cta-row">
+              <a class="btn" href="https://wa.me/2348136805462">WhatsApp Us</a>
+              <a class="btn outline" href="mailto:christianchildacademy.zaria@gmail.com?subject=Christian%20Child%20Academy%20Inquiry">Send Email</a>
+            </div>
+
+            <p class="muted small">
+              Map: add your Google Maps link later when the exact building/venue is confirmed.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="serif">Send a Message</h3>
+            <p class="muted small">
+              This sends via your email app (no login required).
+            </p>
+
+            <form class="form" action="mailto:christianchildacademy.zaria@gmail.com" method="post" enctype="text/plain">
+              <label>Your Name
+                <input name="name" required placeholder="Your full name" />
+              </label>
+
+              <label>Your Phone
+                <input name="phone" placeholder="+234..." />
+              </label>
+
+              <label>Message
+                <textarea name="message" rows="5" required placeholder="Admissions / Partnership / Visit request"></textarea>
+              </label>
+
+              <button class="btn" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <p style="margin:0">
+        © <span id="year"></span> Christian Child Academy — <span class="serif">Educating the Mind, Grounding the Soul</span>
+      </p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const btn = document.getElementById("navBtn");
+    const drawer = document.getElementById("drawer");
+    btn?.addEventListener("click", () => {
+      const open = drawer.style.display === "block";
+      drawer.style.display = open ? "none" : "block";
+      btn.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+
+    // Close drawer on link click
+    drawer?.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => {
+        drawer.style.display = "none";
+        btn.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>
